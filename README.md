@@ -17,17 +17,19 @@ Elde edilen bulgular:
 ## Veri Seti ve Atıf
 - **Veri Seti:** Steam Reviews (`adde023/steam-reviews`, Hugging Face — yaklaşık 114 milyon inceleme, 24 sütun).
 - **Lisans:** `CC BY-NC 4.0` (akademik kullanıma açık).
-- **Veri Erişimi:** Çalışmada kullanılan temizlenmiş ve örneklenmiş ortak veri seti ile bölme indeksleri `data/` klasöründe (100 MB altında) yer almaktadır. Ham veri setine aşağıdaki kaynaklardan ulaşılabilir:
+- **Veri Erişimi:** Çalışmada kullanılan temizlenmiş ve örneklenmiş ortak veri seti ile bölme indeksleri `data/ortak/` klasöründe (100 MB altında) yer almaktadır. Ham veri setine aşağıdaki kaynaklardan ulaşılabilir:
   - `[1] adde023, "Steam Reviews Dataset," Hugging Face, 2026. [Çevrimiçi]. Erişim: https://huggingface.co/datasets/adde023/steam-reviews`
   - `[2] kieranpoc, "Steam Reviews," Kaggle. [Çevrimiçi]. Erişim: https://www.kaggle.com/datasets/kieranpoc/steam-reviews`
 
 ## Depo Yapısı
 ```text
 .
-├── data/                   # Ortak temizlenmiş veri örneklemi, bölme indeksleri ve veri sözlüğü
+├── data/
+│   └── ortak/              # Ortak temizlenmiş veri örneklemi, bölme indeksleri ve veri sözlüğü
+├── docs/                   # Proje önerisi, final raporu (PDF), sunum slaytları (.pptx) ve video (.mp4)
 ├── notebooks/              # Çalıştırma sırasına göre numaralandırılmış Jupyter Notebook dosyaları
-├── reports/                # Proje önerisi, final raporu (PDF), sunum slaytları (.pptx) ve video (.mp4)
 ├── src/                    # Ortak değerlendirme ölçütleri modülü (metrics_utils.py)
+├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
@@ -51,8 +53,8 @@ Tüm defterler göreli dosya yolları ve sabit tohum değeri (`42`) ile baştan 
 4. `notebooks/AtakanSahin_23040101062_HeadsDEV_FET445_2.ipynb` — Ekip karşılaştırması, hata ve bölgesel/dil bazlı analiz
 
 ## Teslim Dosyaları ve Bağlantılar
-- **Proje Önerisi:** `reports/AtakanSahin_23040101062_HeadsDEV_FET445_ProjectOutline.pdf`
-- **Final Raporu (PDF):** `reports/AtakanSahin_23040101062_HeadsDEV_FET445_ProjectReport.pdf`
-- **PowerPoint Sunumu:** `reports/[SunumDosyaAdi].pptx`
-- **Sunum Videosu (MP4):** `reports/AtakanSahin_23040101062_HeadsDEV_FET445_Presentation.mp4`
+- **Proje Önerisi:** `docs/AtakanSahin_23040101062_HeadsDEV_FET445_ProjectOutline.pdf`
+- **Final Raporu (PDF):** `docs/AtakanSahin_23040101062_HeadsDEV_FET445_ProjectReport.pdf`
+- **PowerPoint Sunumu:** `docs/[SunumDosyaAdi].pptx`
+- **Sunum Videosu (MP4):** `docs/AtakanSahin_23040101062_HeadsDEV_FET445_Presentation.mp4`
 - **YouTube Sunum Bağlantısı:** `[YouTube bağlantısı eklenecek]`
