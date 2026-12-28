@@ -4,6 +4,7 @@ FET445 Veri Madenciliği Final Projesi. Enes Hamza Arslan, Atakan Şahin, Ferhat
 
 ## 1. Proje kısaca
 
+- **Başlık:** Steam Oyun Değerlendirmelerinde Dil Pazarı ve Oynama Özelliklerine Göre Oyuncu Memnuniyetinin Tahmini
 - **Soru:** Bir Steam incelemesinde kayıtlı "önermiyorum" kararı; oynama süresi, edinme biçimi, zaman, dil ve yazım özelliklerinden ne ölçüde tahmin edilebilir?
 - **Veri:** Hugging Face `adde023/steam-reviews`. Yaklaşık 114 milyon satır, 24 sütun.
 - **Hedef:** "Önermiyorum" = 1, "öneriyorum" = 0.

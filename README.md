@@ -1,18 +1,18 @@
-# Steam Oyun Değerlendirmelerinde Bölgesel Oynama Profillerine Göre Oyuncu Memnuniyeti Tahmini
+# Steam Oyun Değerlendirmelerinde Dil Pazarı ve Oynama Özelliklerine Göre Oyuncu Memnuniyetinin Tahmini
 
 **Ders:** Veri Madenciliği (FET445) — Final Projesi  
 **Öğretim Üyesi:** Dr. Yıldız Karadayı  
 **Ekip:** HeadsDEV — Atakan Şahin (`23040101062`), Enes Hamza Arslan (`23040101032`), Ferhat Sayın (`23040101070`)
 
 ## Araştırma Sorusu
-> **Steam Oyun Değerlendirmelerinde Bölgesel Oynama Profillerine Göre Oyuncu Memnuniyeti Nasıl Tahmin Edilebilir?**
+> **Bir Steam incelemesinde kayıtlı "önermiyorum" kararı; oynama süresi, edinme biçimi, zaman, dil ve yazım özelliklerinden ne ölçüde tahmin edilebilir?**
 
 ## Projenin Amacı
-Steam üzerinde farklı dil ve bölge pazarlarındaki oyuncuların oyun oynama alışkanlıkları, satın alma tercihleri ve inceleme davranışları önemli ölçüde farklılık gösterir. Bu projenin temel amacı, bölgesel oynama profillerinden yola çıkarak bir oyuncunun bir oyundan memnun kalıp kalmayacağını tahmin etmek ve **oyuncuların gerçekten sevebileceği oyunları önerebilmek** için veriye dayalı karar desteği sunmaktır.
+Farklı dil pazarlarındaki Steam oyuncularının oynama süreleri, oyunu edinme biçimleri ve inceleme davranışları birbirinden ayrışır. Bu proje, bu özelliklerden yola çıkarak bir oyuncunun oyundan memnun kalıp kalmadığını (incelemedeki tavsiye kararını) tahmin eder ve üç farklı öznitelik seçimi yolunu aynı veri, aynı katlar ve aynı ölçütlerle karşılaştırır.
 
-Elde edilen bulgular:
-- **Oyuncular için:** Oynama profiline ve bölgesel eğilimlere uygun, beğenilme olasılığı yüksek oyunların öne çıkarılmasına,
-- **Oyun geliştiricileri ve yayıncılar için:** Bölgesel pazar yerelleştirmesi, erken erişim stratejileri ve memnuniyetsizlik yaratan dönemlerin önceden tespit edilmesine katkı sağlar.
+Elde edilen bulgular, oyun geliştiricileri ve yayıncılar için memnuniyetsizliğin hangi dil pazarlarında, oynama sürelerinde ve dönemlerde yoğunlaştığını gösterir.
+
+**Not:** Veri setinde ülke bilgisi yoktur; pazarlar inceleme diliyle temsil edilir. Dil, oyuncunun yaşadığı ülkeyi göstermez. Proje önerisindeki K-Means ile bölgesel profil çıkarma adımı, tek araştırma sorusuna odaklanmak için kapsam dışında bırakılmıştır.
 
 ## Veri Seti ve Atıf
 - **Veri Seti:** Steam Reviews (`adde023/steam-reviews`, Hugging Face — yaklaşık 114 milyon inceleme, 24 sütun).
@@ -36,7 +36,7 @@ Elde edilen bulgular:
 
 ## Kurulum (`fet445` Ortamı)
 ```bash
-conda create -n fet445 python=3.11 -y
+conda create -n fet445 python=3.12 -y
 conda activate fet445
 pip install -r requirements.txt
 ```
@@ -50,7 +50,7 @@ Tüm defterler göreli dosya yolları ve sabit tohum değeri (`42`) ile baştan 
    - `notebooks/EnesHamzaArslan_23040101032_HeadsDEV_FET445_3.ipynb`
    - `notebooks/AtakanSahin_23040101062_HeadsDEV_FET445_1.ipynb`
    - `notebooks/FerhatSayin_23040101070_HeadsDEV_FET445_1.ipynb`
-4. `notebooks/AtakanSahin_23040101062_HeadsDEV_FET445_2.ipynb` — Ekip karşılaştırması, hata ve bölgesel/dil bazlı analiz
+4. `notebooks/AtakanSahin_23040101062_HeadsDEV_FET445_2.ipynb` — Ekip karşılaştırması, hata ve dil bazlı analiz
 
 ## Teslim Dosyaları ve Bağlantılar
 - **Proje Önerisi:** `docs/AtakanSahin_23040101062_HeadsDEV_FET445_ProjectOutline.pdf`
