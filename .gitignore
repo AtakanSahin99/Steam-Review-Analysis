@@ -7,3 +7,6 @@ __pycache__/
 
 # Pipeline önbelleği (3 numaralı defter üretir)
 .cache/
+
+# Windows PowerShell geçici önbelleği
+Microsoft/

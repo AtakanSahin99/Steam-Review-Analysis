@@ -2,6 +2,7 @@
 
 Tüm ekip üyelerinin modelleme ve karşılaştırma defterlerinde aynı ölçütleri,
 aynı karar eşiğini (0,5) ve aynı özet tablo şemasını kullanması için hazırlanmıştır.
+Hazırlayan: Atakan Şahin (23040101062).
 """
 
 from __future__ import annotations
