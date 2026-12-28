@@ -1,10 +1,6 @@
 # Rapor Bölümleri (§6.3, §6.5, §7, §8, §9 ve §11) — Atakan Şahin (23040101062)
 
-*Bu dosya, `EnesHamzaArslan_23040101032_HeadsDEV_FET445_ProjectReport.docx` genel rapor şablonundaki başlık numaraları, tablo/şekil düzeni ve yazım diliyle birebir uyumlu olacak biçimde hazırlanmıştır. Her bölüm, genel rapordaki karşılık gelen yer tutucunun yerine doğrudan yapıştırılabilir.*
-
----
-
-## 6.3 Dönüşümler ve kodlama (Tablo 6.2 eklemesi — Atakan)
+## 6.3 Dönüşümler ve kodlama (Tablo 6.2 eklemesi)
 
 *Genel rapordaki Tablo 6.2'ye eklenecek sütunlar (k-NN ve Bagging):*
 
