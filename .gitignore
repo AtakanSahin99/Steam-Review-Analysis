@@ -3,6 +3,7 @@ data/havuz/
 
 .ipynb_checkpoints/
 __pycache__/
+*.py[cod]
 
 # Pipeline önbelleği (3 numaralı defter üretir)
 .cache/
