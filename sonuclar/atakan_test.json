@@ -1,0 +1,13 @@
+{
+  "model": "HGB (15 öznitelik)",
+  "ayar": {
+    "model__learning_rate": 0.05,
+    "model__max_leaf_nodes": 63
+  },
+  "test_satir": 100000,
+  "test_pozitif_orani": 0.13808,
+  "AP": 0.3513609627440263,
+  "makro_F1": 0.5808479666229074,
+  "dengeli_dogruluk": 0.68603102889644,
+  "ROC_AUC": 0.7566006379106249
+}
