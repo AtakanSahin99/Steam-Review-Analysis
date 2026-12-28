@@ -1,0 +1,5 @@
+# Oyuncu kimliği içeren ara dosyalar: yüklenmez
+data/havuz/
+
+.ipynb_checkpoints/
+__pycache__/

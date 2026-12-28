@@ -1,0 +1,42 @@
+{
+  "kaynak": "adde023/steam-reviews",
+  "surum": "d0ec12b33dffb8109b683b2e07780e2fc6b97187",
+  "lisans": "CC BY-NC 4.0",
+  "tohum": 42,
+  "secilen_dosya": 100,
+  "ornekleme_orani": 0.03595649982650989,
+  "adimlar": {
+    "Seçilen 100 dosya": 16686830,
+    "Örneklenen": 600236,
+    "İnceleme tekrarı silinince": 600236,
+    "Oyuncu başına tek inceleme": 570221,
+    "Havuz": 500000
+  },
+  "ogrenme_egrisi_AP": {
+    "8000": 0.27342,
+    "16000": 0.2923,
+    "32000": 0.31375,
+    "64000": 0.32792,
+    "128000": 0.33659,
+    "320000": 0.34499
+  },
+  "AP_farki_320bin_64bin": 0.01707,
+  "son_satir": 500000,
+  "oznitelikler": [
+    "log_oynama",
+    "iki_saatten_az",
+    "satin_alindi",
+    "ucretsiz_alindi",
+    "erken_erisim",
+    "yil",
+    "ay",
+    "haftanin_gunu",
+    "saat",
+    "hafta_sonu",
+    "karakter_sayisi",
+    "unlem_sayisi",
+    "soru_sayisi",
+    "baglanti_var",
+    "dil"
+  ]
+}

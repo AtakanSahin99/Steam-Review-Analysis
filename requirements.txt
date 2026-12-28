@@ -1,0 +1,11 @@
+# Python 3.12
+pandas==3.1.0
+pyarrow==26.0.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+seaborn==0.13.2
+huggingface_hub==2.4.0
+notebook==7.6.3
+jupyterlab==4.6.6
+ipykernel==7.3.0
