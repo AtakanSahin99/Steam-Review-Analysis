@@ -14,7 +14,7 @@
 
 ### 7.1 Zorunlu Ekip Karşılaştırma Tablosu
 
-Üç ekip üyesi de aynı 400.000 satırlık eğitim kümesi, aynı 5 katlı ön-tanımlı çapraz doğrulama (`TOHUM = 42`) ve aynı karar eşiği (`0.5`) altında ortak modellerini (Kukla, LR, HGB) ve kendi ek modellerini karşılaştırmıştır. Tüm sonuçlar `sonuclar/ekip_karsilastirma.csv` dosyasında toplanmıştır (bkz. Şekil: `docs/sekiller/sekil_atakan_ekip_karsilastirma.png`).
+Üç ekip üyesi de aynı 400.000 satırlık eğitim kümesi, aynı 5 katlı ön-tanımlı çapraz doğrulama (`TOHUM = 42`) ve aynı karar eşiği (`0.5`) altında ortak modellerini (Kukla, LR, HGB) ve kendi ek modellerini karşılaştırmıştır. Tüm sonuçlar `sonuclar/AtakanSahin_ekip_karsilastirma_tablosu.csv` dosyasında toplanmıştır (bkz. Şekil: `docs/sekiller/AtakanSahin_ekip_modelleri_karsilastirma_grafigi.png`).
 
 | Üye | Öznitelik Seçim Yolu | Model | Öznitelik | AP (ÇD ort ± ss) | Makro F1 (ÇD) | Dengeli Doğ. (ÇD) | ROC-AUC (ÇD) | Eğitim−ÇD AP | Süre (sn/kat) | Final Test (100k) |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -50,7 +50,7 @@ Test skorlarının çapraz doğrulama ortalamalarıyla birebir tutarlı (hatta A
 
 ### 7.3 HGB Sağlamlık Kontrolleri (Yalnızca Eğitim Verisi)
 
-Kazanan modelin oyun kimliklerine veya takvim trendine aşırı yaslanıp yaslanmadığını test etmek için 400.000 eğitim satırı üzerinde iki ek 5 katlı ÇD kontrolü yapılmıştır (`sonuclar/atakan_saglamlik.csv`):
+Kazanan modelin oyun kimliklerine veya takvim trendine aşırı yaslanıp yaslanmadığını test etmek için 400.000 eğitim satırı üzerinde iki ek 5 katlı ÇD kontrolü yapılmıştır (`sonuclar/AtakanSahin_hgb_saglamlik_kontrolleri.csv`):
 
 | Sağlamlık Senaryosu | Öznitelik | AP (ort ± ss) | Standart ÇD'ye Fark | Makro F1 | Dengeli Doğ. | ROC-AUC |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -66,9 +66,9 @@ Model daha önce hiç görmediği oyunlarda (`appid` gruplu ÇD) AP'de `-0.0406`
 
 ### 8.1 Karışıklık Matrisi ve Tipik Hata Profilleri
 
-100.000 satırlık final test kümesinde (`esik = 0.5`, bkz. `docs/sekiller/sekil_atakan_karisiklik_matrisi.png`) karışıklık matrisi **TN = 58.623 (%68.0)**, **FP = 27.569 (%32.0)**, **FN = 4.254 (%30.8)** ve **TP = 9.554 (%69.2)** olarak gerçekleşmiştir. Azınlık sınıfında (`önermiyorum`) **duyarlılık (recall) = `0.6919`**, **kesinlik (precision) = `0.2574`** ve **özgüllük = `0.6801`** elde edilmiştir. Sınıf ağırlıklandırması (`class_weight="balanced"`) nedeniyle model incelemelerin %37.1'ini pozitif tahmin etmekte, böylece gerçek olumsuz incelemelerin yaklaşık %70'ini yakalarken karşılığında %32.0 yanlış pozitif üretmektedir.
+100.000 satırlık final test kümesinde (`esik = 0.5`, bkz. `docs/sekiller/AtakanSahin_final_test_karisiklik_matrisi.png`) karışıklık matrisi **TN = 58.623 (%68.0)**, **FP = 27.569 (%32.0)**, **FN = 4.254 (%30.8)** ve **TP = 9.554 (%69.2)** olarak gerçekleşmiştir. Azınlık sınıfında (`önermiyorum`) **duyarlılık (recall) = `0.6919`**, **kesinlik (precision) = `0.2574`** ve **özgüllük = `0.6801`** elde edilmiştir. Sınıf ağırlıklandırması (`class_weight="balanced"`) nedeniyle model incelemelerin %37.1'ini pozitif tahmin etmekte, böylece gerçek olumsuz incelemelerin yaklaşık %70'ini yakalarken karşılığında %32.0 yanlış pozitif üretmektedir.
 
-Hata gruplarının öznitelik profilleri (`sonuclar/atakan_hata_profili.csv`, Steam oynama süresi dakika cinsindendir) modelin iki tipik yanılma biçimini açıkça ortaya koymaktadır:
+Hata gruplarının öznitelik profilleri (`sonuclar/AtakanSahin_hata_analizi_fp_fn_profili.csv`, Steam oynama süresi dakika cinsindendir) modelin iki tipik yanılma biçimini açıkça ortaya koymaktadır:
 
 | Grup | Adet | Ort. Olasılık | Medyan Oynama (dk / saat) | < 2 Saat Oranı | Medyan Karakter | Ort. Soru İşareti |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -82,7 +82,7 @@ Hata gruplarının öznitelik profilleri (`sonuclar/atakan_hata_profili.csv`, St
 
 ### 8.2 Permütasyon Öznitelik Önemi
 
-Test kümesinde 5 tekrarla hesaplanan permütasyon önemine göre (`sonuclar/atakan_permutasyon_onemi.csv`, bkz. `docs/sekiller/sekil_atakan_permutasyon_onemi.png`) birincil ölçüt olan AP'yi en çok etkileyen öznitelikler sırasıyla:
+Test kümesinde 5 tekrarla hesaplanan permütasyon önemine göre (`sonuclar/AtakanSahin_permutasyon_oznitelik_onemi.csv`, bkz. `docs/sekiller/AtakanSahin_permutasyon_oznitelik_onemi_grafigi.png`) birincil ölçüt olan AP'yi en çok etkileyen öznitelikler sırasıyla:
 1. **`log_oynama` (`0.1280 ± 0.0021`)** — açık ara en güçlü belirleyici,
 2. **`karakter_sayisi` (`0.0788 ± 0.0009`)** — olumsuz incelemelerin belirgin biçimde daha uzun yazılması,
 3. **`dil` (`0.0555 ± 0.0017`)** — dil pazarları arasındaki memnuniyet ve yazım farkları,
@@ -93,7 +93,7 @@ Test kümesinde 5 tekrarla hesaplanan permütasyon önemine göre (`sonuclar/ata
 
 ### 8.3 Dil Pazarlarına Göre Başarı ve Adalet Kontrolü
 
-Test kümesinde en az 500 incelemeye sahip **14 dil pazarı** ayrı ayrı değerlendirilmiştir (`sonuclar/atakan_dil_analizi.csv`, bkz. `docs/sekiller/sekil_atakan_dil_analizi.png`):
+Test kümesinde en az 500 incelemeye sahip **14 dil pazarı** ayrı ayrı değerlendirilmiştir (`sonuclar/AtakanSahin_dil_pazari_adalet_analizi.csv`, bkz. `docs/sekiller/AtakanSahin_dil_pazari_adalet_analizi_grafigi.png`):
 
 | Dil Pazarı | Örnek (n) | Baz Oran | AP | AP Katı | Makro F1 | Dengeli Doğ. | ROC-AUC | Duyarlılık | FP Oranı |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
